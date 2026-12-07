@@ -1,5 +1,6 @@
 **
 !Dockerfile
 !server.cjs
-!docs/
-!docs/index.html
+!buildr-auth.cjs
+!dist/
+!dist/index.html

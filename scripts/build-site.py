@@ -20,6 +20,8 @@ window.openai={widgetState:state,setWidgetState:async value=>{window.openai.widg
 <p id="storage-note" hidden style="color:#fff">Browser storage is unavailable. Progress will not survive a reload.</p>
 '''
 (root / 'docs').mkdir(exist_ok=True)
-(root / 'docs/index.html').write_text(wrapper + fragment + '\n</body></html>\n')
+(root / 'dist').mkdir(exist_ok=True)
+(root / 'dist/index.html').write_text(wrapper + fragment + '\n</body></html>\n')
+(root / 'docs/index.html').write_text('''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=https://felt-web-production.up.railway.app/"><title>Felt</title><p><a href="https://felt-web-production.up.railway.app/">Continue to Felt</a></p></html>''')
 (root / 'docs/.nojekyll').touch()
-print('Built docs/index.html')
+print('Built protected dist/index.html and public redirect docs/index.html')
