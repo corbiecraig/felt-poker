@@ -1,0 +1,553 @@
+{
+  "checked": "2026-12-06",
+  "scope": "Synthetic rule/value tests, not independent strategy or GTO validation",
+  "tests": {
+    "streets": 4,
+    "legalBranchChecks": 150,
+    "independentRiverDeals": 50,
+    "exactSplitCallEV": 6,
+    "hiddenInformationIsolation": true
+  },
+  "largeCommitment": {
+    "version": "continuation-v1",
+    "samples": 32,
+    "rangeExponents": [
+      1
+    ],
+    "policySamples": 24,
+    "seed": 123,
+    "chosen": "raise:200",
+    "best": "raise:6",
+    "robustAlternative": "fold",
+    "alternatives": [
+      {
+        "type": "fold",
+        "id": "fold",
+        "samples": 512,
+        "ev": 0,
+        "se": 0,
+        "advantage": 14.515625,
+        "lowerAdvantage": 4.13509778917342,
+        "upperAdvantage": 24.89615221082658
+      },
+      {
+        "type": "call",
+        "id": "call",
+        "samples": 32,
+        "ev": -1.84375,
+        "se": 0.15625,
+        "advantage": 1.53125,
+        "lowerAdvantage": -20.657618476368793,
+        "upperAdvantage": 23.720118476368793
+      },
+      {
+        "type": "raise",
+        "to": 4,
+        "id": "raise:4",
+        "samples": 32,
+        "ev": 0.65625,
+        "se": 0.7494747824955649,
+        "advantage": 4.03125,
+        "lowerAdvantage": -17.79202680416647,
+        "upperAdvantage": 25.85452680416647
+      },
+      {
+        "type": "raise",
+        "to": 5,
+        "id": "raise:5",
+        "samples": 32,
+        "ev": 0.8125,
+        "se": 0.7356661179480636,
+        "advantage": 4.1875,
+        "lowerAdvantage": -17.496103204575288,
+        "upperAdvantage": 25.871103204575288
+      },
+      {
+        "type": "raise",
+        "to": 6,
+        "id": "raise:6",
+        "samples": 32,
+        "ev": 1.1875,
+        "se": 0.9074484567251758,
+        "advantage": 4.5625,
+        "lowerAdvantage": -17.040940417045213,
+        "upperAdvantage": 26.165940417045213
+      },
+      {
+        "type": "raise",
+        "to": 10,
+        "id": "raise:10",
+        "samples": 32,
+        "ev": 0.5625,
+        "se": 1.3809895207609697,
+        "advantage": 3.9375,
+        "lowerAdvantage": -17.579453854470273,
+        "upperAdvantage": 25.454453854470273
+      },
+      {
+        "type": "raise",
+        "to": 200,
+        "id": "raise:200",
+        "samples": 512,
+        "ev": -14.515625,
+        "se": 2.965864917379023,
+        "advantage": 0,
+        "lowerAdvantage": 0,
+        "upperAdvantage": 0
+      }
+    ],
+    "loss": 15.703125,
+    "robustLoss": 4.13509778917342,
+    "tolerance": 1,
+    "status": "costly",
+    "pointAdjustment": -2,
+    "simulationMargin": 3.5,
+    "benchmark": "Opponent model; not GTO",
+    "continuation": "Felt bot with 24 equity samples per future decision",
+    "rake": 0,
+    "refinement": {
+      "samples": 512,
+      "actions": [
+        "fold",
+        "raise:200"
+      ]
+    }
+  },
+  "measured": [
+    {
+      "street": 0,
+      "pot": 3,
+      "hero": [
+        41,
+        7
+      ],
+      "board": [],
+      "chosen": {
+        "type": "call"
+      },
+      "milliseconds": 130.45850000000002,
+      "result": {
+        "version": "continuation-v1",
+        "samples": 32,
+        "rangeExponents": [
+          1
+        ],
+        "policySamples": 24,
+        "seed": 700,
+        "chosen": "call",
+        "best": "raise:200",
+        "robustAlternative": null,
+        "alternatives": [
+          {
+            "type": "fold",
+            "id": "fold",
+            "samples": 32,
+            "ev": 0,
+            "se": 0,
+            "advantage": 1.375,
+            "lowerAdvantage": 0.33551976775611236,
+            "upperAdvantage": 2.4144802322438874
+          },
+          {
+            "type": "call",
+            "id": "call",
+            "samples": 32,
+            "ev": -1.375,
+            "se": 0.29699435206968217,
+            "advantage": 0,
+            "lowerAdvantage": 0,
+            "upperAdvantage": 0
+          },
+          {
+            "type": "raise",
+            "to": 4,
+            "id": "raise:4",
+            "samples": 32,
+            "ev": 0.0625,
+            "se": 0.7098635432250342,
+            "advantage": 1.4375,
+            "lowerAdvantage": -0.9713146157026245,
+            "upperAdvantage": 3.8463146157026245
+          },
+          {
+            "type": "raise",
+            "to": 5,
+            "id": "raise:5",
+            "samples": 32,
+            "ev": 0.375,
+            "se": 0.7760918427525809,
+            "advantage": 1.75,
+            "lowerAdvantage": -0.9262470713849971,
+            "upperAdvantage": 4.4262470713849975
+          },
+          {
+            "type": "raise",
+            "to": 6,
+            "id": "raise:6",
+            "samples": 32,
+            "ev": 0.09375,
+            "se": 0.886001546228535,
+            "advantage": 1.46875,
+            "lowerAdvantage": -1.5744731009635,
+            "upperAdvantage": 4.5119731009635
+          },
+          {
+            "type": "raise",
+            "to": 10,
+            "id": "raise:10",
+            "samples": 32,
+            "ev": -1.03125,
+            "se": 1.3293252403975728,
+            "advantage": 0.34375,
+            "lowerAdvantage": -4.209964994320129,
+            "upperAdvantage": 4.897464994320129
+          },
+          {
+            "type": "raise",
+            "to": 200,
+            "id": "raise:200",
+            "samples": 32,
+            "ev": 9.15625,
+            "se": 10.998360341047762,
+            "advantage": 10.53125,
+            "lowerAdvantage": -28.016506790978525,
+            "upperAdvantage": 49.079006790978525
+          }
+        ],
+        "loss": 10.53125,
+        "robustLoss": 0.33551976775611236,
+        "tolerance": 1,
+        "status": "close",
+        "pointAdjustment": 0,
+        "simulationMargin": 3.5,
+        "benchmark": "Opponent model; not GTO",
+        "continuation": "Felt bot with 24 equity samples per future decision",
+        "rake": 0
+      }
+    },
+    {
+      "street": 1,
+      "pot": 12,
+      "hero": [
+        41,
+        7
+      ],
+      "board": [
+        37,
+        13,
+        46
+      ],
+      "chosen": {
+        "type": "check"
+      },
+      "milliseconds": 4254.288209,
+      "result": {
+        "version": "continuation-v1",
+        "samples": 32,
+        "rangeExponents": [
+          0.6,
+          1,
+          1.5
+        ],
+        "policySamples": 24,
+        "seed": 701,
+        "chosen": "check",
+        "best": "raise:18",
+        "robustAlternative": null,
+        "alternatives": [
+          {
+            "type": "check",
+            "id": "check",
+            "samples": 32,
+            "ev": 0.375,
+            "se": 0.375,
+            "advantage": 0,
+            "lowerAdvantage": 0,
+            "upperAdvantage": 0
+          },
+          {
+            "type": "raise",
+            "to": 4,
+            "id": "raise:4",
+            "samples": 32,
+            "ev": -1,
+            "se": 1.121634751658949,
+            "advantage": -1.375,
+            "lowerAdvantage": -5.6203574025995096,
+            "upperAdvantage": 7.398287874048122
+          },
+          {
+            "type": "raise",
+            "to": 8,
+            "id": "raise:8",
+            "samples": 32,
+            "ev": 2,
+            "se": 1.796053020267749,
+            "advantage": 1.625,
+            "lowerAdvantage": -6.59679084516404,
+            "upperAdvantage": 10.555502294342444
+          },
+          {
+            "type": "raise",
+            "to": 12,
+            "id": "raise:12",
+            "samples": 32,
+            "ev": 1.5,
+            "se": 2.1383593349017116,
+            "advantage": 1.125,
+            "lowerAdvantage": -8.800951141346639,
+            "upperAdvantage": 10.418005259931729
+          },
+          {
+            "type": "raise",
+            "to": 18,
+            "id": "raise:18",
+            "samples": 32,
+            "ev": 10.125,
+            "se": 1.3042656443254732,
+            "advantage": 9.75,
+            "lowerAdvantage": -4.904890168775765,
+            "upperAdvantage": 15.717390168775765
+          },
+          {
+            "type": "raise",
+            "to": 198,
+            "id": "raise:198",
+            "samples": 32,
+            "ev": 5.4375,
+            "se": 6.5625,
+            "advantage": 5.0625,
+            "lowerAdvantage": -46.726584052319,
+            "upperAdvantage": 30.101584052318998
+          }
+        ],
+        "loss": 9.75,
+        "robustLoss": 0,
+        "tolerance": 1,
+        "status": "close",
+        "pointAdjustment": 0,
+        "simulationMargin": 3.5,
+        "benchmark": "Opponent model; not GTO",
+        "continuation": "Felt bot with 24 equity samples per future decision",
+        "rake": 0
+      }
+    },
+    {
+      "street": 2,
+      "pot": 12,
+      "hero": [
+        41,
+        7
+      ],
+      "board": [
+        37,
+        13,
+        46,
+        21
+      ],
+      "chosen": {
+        "type": "check"
+      },
+      "milliseconds": 4590.972458,
+      "result": {
+        "version": "continuation-v1",
+        "samples": 32,
+        "rangeExponents": [
+          0.6,
+          1,
+          1.5
+        ],
+        "policySamples": 24,
+        "seed": 702,
+        "chosen": "check",
+        "best": "raise:18",
+        "robustAlternative": null,
+        "alternatives": [
+          {
+            "type": "check",
+            "id": "check",
+            "samples": 32,
+            "ev": 0.5,
+            "se": 1.3410395582436014,
+            "advantage": 0,
+            "lowerAdvantage": 0,
+            "upperAdvantage": 0
+          },
+          {
+            "type": "raise",
+            "to": 4,
+            "id": "raise:4",
+            "samples": 32,
+            "ev": -0.5625,
+            "se": 2.662439420785915,
+            "advantage": -1.0625,
+            "lowerAdvantage": -20.427012537624353,
+            "upperAdvantage": 10.177012537624353
+          },
+          {
+            "type": "raise",
+            "to": 8,
+            "id": "raise:8",
+            "samples": 32,
+            "ev": -1.4375,
+            "se": 3.720024686659329,
+            "advantage": -1.9375,
+            "lowerAdvantage": -29.468257979908902,
+            "upperAdvantage": 15.093257979908902
+          },
+          {
+            "type": "raise",
+            "to": 12,
+            "id": "raise:12",
+            "samples": 32,
+            "ev": 0.5,
+            "se": 3.727621398468812,
+            "advantage": 0,
+            "lowerAdvantage": -27.214105748870157,
+            "upperAdvantage": 17.401605748870157
+          },
+          {
+            "type": "raise",
+            "to": 18,
+            "id": "raise:18",
+            "samples": 32,
+            "ev": 6.96875,
+            "se": 2.8203910357888433,
+            "advantage": 6.46875,
+            "lowerAdvantage": -10.500479730455684,
+            "upperAdvantage": 16.12703018837084
+          },
+          {
+            "type": "raise",
+            "to": 198,
+            "id": "raise:198",
+            "samples": 32,
+            "ev": -27.375,
+            "se": 14.721456115523706,
+            "advantage": -27.875,
+            "lowerAdvantage": -79.4628505619767,
+            "upperAdvantage": 47.0410558615038
+          }
+        ],
+        "loss": 6.46875,
+        "robustLoss": 0,
+        "tolerance": 1,
+        "status": "close",
+        "pointAdjustment": 0,
+        "simulationMargin": 3.5,
+        "benchmark": "Opponent model; not GTO",
+        "continuation": "Felt bot with 24 equity samples per future decision",
+        "rake": 0
+      }
+    },
+    {
+      "street": 3,
+      "pot": 12,
+      "hero": [
+        41,
+        7
+      ],
+      "board": [
+        37,
+        13,
+        46,
+        21,
+        16
+      ],
+      "chosen": {
+        "type": "check"
+      },
+      "milliseconds": 6521.443792,
+      "result": {
+        "version": "continuation-v1",
+        "samples": 32,
+        "rangeExponents": [
+          0.6,
+          1,
+          1.5
+        ],
+        "policySamples": 24,
+        "seed": 703,
+        "chosen": "check",
+        "best": "raise:18",
+        "robustAlternative": null,
+        "alternatives": [
+          {
+            "type": "check",
+            "id": "check",
+            "samples": 32,
+            "ev": 0,
+            "se": 0,
+            "advantage": 0,
+            "lowerAdvantage": 0,
+            "upperAdvantage": 0
+          },
+          {
+            "type": "raise",
+            "to": 4,
+            "id": "raise:4",
+            "samples": 32,
+            "ev": 2.5,
+            "se": 1.411359445311848,
+            "advantage": 2.5,
+            "lowerAdvantage": -4.022123038374072,
+            "upperAdvantage": 7.439758058591468
+          },
+          {
+            "type": "raise",
+            "to": 8,
+            "id": "raise:8",
+            "samples": 32,
+            "ev": 0.125,
+            "se": 1.7641993066398103,
+            "advantage": 0.125,
+            "lowerAdvantage": -7.577449990098309,
+            "upperAdvantage": 6.299697573239336
+          },
+          {
+            "type": "raise",
+            "to": 12,
+            "id": "raise:12",
+            "samples": 32,
+            "ev": -2.25,
+            "se": 2.1170391679677723,
+            "advantage": -2.25,
+            "lowerAdvantage": -10.915631176755493,
+            "upperAdvantage": 5.159637087887203
+          },
+          {
+            "type": "raise",
+            "to": 18,
+            "id": "raise:18",
+            "samples": 32,
+            "ev": 2.625,
+            "se": 2.4974785671849893,
+            "advantage": 2.625,
+            "lowerAdvantage": -12.429278356405682,
+            "upperAdvantage": 11.366174985147463
+          },
+          {
+            "type": "raise",
+            "to": 198,
+            "id": "raise:198",
+            "samples": 32,
+            "ev": -40.5,
+            "se": 16.331989192004198,
+            "advantage": -40.5,
+            "lowerAdvantage": -138.14682451901302,
+            "upperAdvantage": 16.66196217201469
+          }
+        ],
+        "loss": 2.625,
+        "robustLoss": 0,
+        "tolerance": 1,
+        "status": "close",
+        "pointAdjustment": 0,
+        "simulationMargin": 3.5,
+        "benchmark": "Opponent model; not GTO",
+        "continuation": "Felt bot with 24 equity samples per future decision",
+        "rake": 0
+      }
+    }
+  ]
+}
