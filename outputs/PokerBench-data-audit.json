@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-06",
+  "use": "Research only; not imported into grading",
+  "license_card": "Apache-2.0; upstream strategy redistribution rights not independently established",
+  "files": [
+    {
+      "url": "https://huggingface.co/datasets/RZ412/PokerBench/resolve/main/preflop_1k_test_set_game_scenario_information.csv",
+      "file": "preflop_1k_test_set_game_scenario_information.csv",
+      "sha256": "38710b92bbefbaa881c8b16e0d617152dc3606866ed9a88b3687b1194f2203e5",
+      "rows": 1000,
+      "fields": [
+        "",
+        "prev_line",
+        "hero_pos",
+        "hero_holding",
+        "correct_decision",
+        "num_players",
+        "num_bets",
+        "available_moves",
+        "pot_size"
+      ],
+      "streets": {
+        "Preflop": 1000
+      },
+      "has_ev_columns": false
+    },
+    {
+      "url": "https://huggingface.co/datasets/RZ412/PokerBench/resolve/main/postflop_10k_test_set_game_scenario_information.csv",
+      "file": "postflop_10k_test_set_game_scenario_information.csv",
+      "sha256": "cfa73be8948c9927e6f3a7d73c26dd23160d04bb9cc9691ff6408c04cb4178a2",
+      "rows": 10000,
+      "fields": [
+        "",
+        "preflop_action",
+        "board_flop",
+        "board_turn",
+        "board_river",
+        "aggressor_position",
+        "postflop_action",
+        "evaluation_at",
+        "available_moves",
+        "pot_size",
+        "hero_position",
+        "holding",
+        "correct_decision"
+      ],
+      "streets": {
+        "River": 5268,
+        "Turn": 4097,
+        "Flop": 635
+      },
+      "has_ev_columns": false
+    }
+  ]
+}

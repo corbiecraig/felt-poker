@@ -1,0 +1,232 @@
+[
+  {
+    "id": "s01",
+    "title": "1. Brown &amp; Sandholm \u2014 Superhuman AI for multiplayer poker",
+    "urls": [
+      "https://noambrown.com/papers/19-Science-Superhuman.pdf"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s02",
+    "title": "2. Zinkevich et al. \u2014 Regret Minimization in Games with Incomplete Information",
+    "urls": [
+      "https://poker.cs.ualberta.ca/publications/NIPS07-cfr.pdf",
+      "https://proceedings.neurips.cc/paper_files/paper/2007/file/08d98638c6fcd194a4b1e6992063e944-Paper.pdf"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s03",
+    "title": "3. GTO Wizard \u2014 Introducing Multiway Preflop Solving",
+    "urls": [
+      "https://blog.gtowizard.com/introducing-multiway-preflop-solving/",
+      "https://www.pokerlistings.com/news/gto-wizard-rolls-out-custom-multiway-preflop-solving"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s04",
+    "title": "4. GTO Wizard \u2014 Three-way solving",
+    "urls": [
+      "https://blog.gtowizard.com/now_live_3_way_solving_nodelocking_2_0_and_50k_icm_ft_sims/",
+      "https://help.gtowizard.com/how-to-build-custom-solutions/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s05",
+    "title": "5. GTO Wizard \u2014 Terms of service",
+    "urls": [
+      "https://lp.gtowizard.com/en/terms/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s06",
+    "title": "6. PioSOLVER \u2014 Licensing terms",
+    "urls": [
+      "https://site.piosolver.com/docs/licensing/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s07",
+    "title": "7. MonkerSolver \u2014 Product and setup",
+    "urls": [
+      "https://www.monkerware.com/solver.html",
+      "https://monkerware.com/guide.html"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s08",
+    "title": "8. PioSOLVER \u2014 UPI and cloud API",
+    "urls": [
+      "https://site.piosolver.com/docs/upi/",
+      "https://cloud.piosolver.com/docs/api"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s09",
+    "title": "9. Simple Poker \u2014 Simple 3-Way",
+    "urls": [
+      "https://simplepoker.com/en/Solutions/Simple_3-way?partner=splitsuit",
+      "https://www.pokernews.com/news/2020/11/pokernews-holiday-gift-simplepoker-com-gto-poker-solvers-38243.htm"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s10",
+    "title": "10. PokerSnowie \u2014 Training",
+    "urls": [
+      "https://pokersnowie.com/online-manual/training",
+      "https://www.gipsyteam.com/news/18-01-2026/pokersnowie-review"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s11",
+    "title": "11. Advanced Poker Training",
+    "urls": [
+      "https://www.pokertraining.com/",
+      "https://www.youtube.com/watch?v=XkkBEU52qxQ"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s12",
+    "title": "12. GTO Wizard \u2014 Measure performance",
+    "urls": [
+      "https://help.gtowizard.com/measure-performance/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s13",
+    "title": "13. HoldemResources \u2014 Scripted tree building",
+    "urls": [
+      "https://www.holdemresources.net/docs/scripting/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s14",
+    "title": "14. b-inary \u2014 Postflop solver",
+    "urls": [
+      "https://github.com/b-inary/postflop-solver",
+      "https://github.com/b-inary/postflop-solver/issues/46"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s15",
+    "title": "15. Google DeepMind \u2014 OpenSpiel",
+    "urls": [
+      "https://github.com/google-deepmind/open_spiel"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s16",
+    "title": "16. UOFT CPRG \u2014 PokerKit",
+    "urls": [
+      "https://github.com/uoftcprg/pokerkit"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s17",
+    "title": "17. UOFT CPRG \u2014 Poker Hand Histories",
+    "urls": [
+      "https://github.com/uoftcprg/phh-dataset",
+      "https://github.com/uoftcprg/phh-dataset/releases"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s18",
+    "title": "18. GTO Wizard \u2014 Study mode",
+    "urls": [
+      "https://help.gtowizard.com/study-mode/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s19",
+    "title": "19. Andrew Brokos \u2014 Play Optimal Poker 1 &amp; 2",
+    "urls": [
+      "https://www.thinkingpoker.net/play-optimal-poker/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s20",
+    "title": "20. Bill Chen &amp; Jerrod Ankenman \u2014 The Mathematics of Poker",
+    "urls": [
+      "https://www.conjelco.com/mathofpoker/",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000136-I1970023484841164823"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s21",
+    "title": "21. Michael Acevedo \u2014 Modern Poker Theory",
+    "urls": [
+      "https://dandbpoker.com/collections/michael-acevedo/products/modern-poker-theory",
+      "https://www.youtube.com/watch?v=_FPv2L7QR-Q"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s22",
+    "title": "22. Matthew Janda \u2014 Applications of No-Limit Hold\u2019em",
+    "urls": [
+      "https://books.google.com/books/about/Applications_of_No_Limit_Hold_em.html?id=G3y_EAAAQBAJ"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s23",
+    "title": "23. Will Tipton \u2014 Expert Heads Up No Limit Hold\u2019em",
+    "urls": [
+      "https://www.thehendonmob.com/will_tipton/expert_heads_up_no_limit_holdem_excerpt_1",
+      "https://dandbpoker.com/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  },
+  {
+    "id": "s24",
+    "title": "24. PokerStars \u2014 Tools and services rules",
+    "urls": [
+      "https://www.pokerstars.com/tos/",
+      "https://www.pokerstars.com/poker/learn/news/detecting-real-time-assistance-pokerstars/"
+    ],
+    "checked_date": "2026-12-06",
+    "status": "Public documentation located; no commercial strategy rights acquired"
+  }
+]
